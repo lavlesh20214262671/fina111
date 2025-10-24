@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>360° System Health Monitor</title>
+    <link rel="stylesheet" href="css/styles.css?v=1">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔄 360° System Health Monitor</h1>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <div style="text-align: right;">
+                    <div style="font-size: 0.9em; color: #666;">Health Score</div>
+                    <div style="font-size: 2em; font-weight: bold; color: #667eea;" id="healthScore">--</div>
+                </div>
+                <div class="health-badge" id="systemStatus">Loading...</div>
+                <span id="connectionStatus" class="connection-status" style="margin-left: 24px;"></span>
+            </div>
+        </div>
+        
+        <!-- Session Info -->
+        <div class="session-info" id="sessionInfo">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <strong>Session:</strong> <span id="sessionId">Loading...</span> | 
+                    <strong>Mode:</strong> <span id="systemMode">AI-First</span>
+                </div>
+                <span class="session-badge" id="sessionStats">0 scans</span>
+            </div>
+        </div>
+        
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <h3>💾 Disk Usage</h3>
+                <div class="metric-value" id="diskUsage">--</div>
+                <div class="metric-label">Percent Used</div>
+            </div>
+            <div class="metric-card">
+                <h3>🧠 Memory Usage</h3>
+                <div class="metric-value" id="memoryUsage">--</div>
+                <div class="metric-label">Percent Used</div>
+            </div>
+            <div class="metric-card">
+                <h3>⚡ CPU Usage</h3>
+                <div class="metric-value" id="cpuUsage">--</div>
+                <div class="metric-label">Percent Used</div>
+            </div>
+            <div class="metric-card">
+                <h3>🚨 Active Issues</h3>
+                <div class="metric-value" id="activeIssues">--</div>
+                <div class="metric-label">Requiring Attention</div>
+            </div>
+        </div>
+        
+        <div class="actions-bar">
+            <button class="btn btn-primary" id="runScanBtn">
+                🔍 Run Full Scan
+            </button>
+            <button class="btn btn-success" id="showApprovalsBtn">
+                ✅ Pending Approvals (<span id="pendingCount">0</span>)
+            </button>
+            <button class="btn btn-warning" id="viewLogsBtn">
+                📋 View Logs
+            </button>
+            <button class="btn" id="refreshBtn" style="background: #4299e1; color: white;">
+                🔄 Refresh
+            </button>
+            <button class="btn" id="aiPromptBtn" style="background: #805ad5; color: white;">
+                🤖 AI Prompt
+            </button>
+        </div>
+        
+    <div class="main-content" style="display: flex; gap: 32px; width: 100%; min-height: calc(100vh - 300px); padding: 20px; margin-top: 20px;">
+            <!-- Live Activity Feed (Left, Green) -->
+            <div class="live-activity-panel" style="flex: 1; background: #1fa463; border-radius: 12px; padding: 24px; color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); height: 100%; min-height: 600px; display: flex; flex-direction: column;">
+                <h3 style="color: #fff; margin-bottom: 16px; font-size: 1.4em;">🔄 Live Activity</h3>
+                <div id="activityList" style="flex: 1; height: 100%;">
+                    <div class="activity-item">
+                        System initialized and ready
+                    </div>
+                </div>
+            </div>
+
+            <!-- Active Issues (Right) -->
+            <div class="issues-panel" style="flex: 1; background: #181c2f; border-radius: 12px; padding: 24px; color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); height: 100%; min-height: 600px; display: flex; flex-direction: column;">
+                <h2 style="margin-bottom: 20px; color: #ff4d4f; font-size: 1.4em;">🔴 Active Issues</h2>
+                <div id="issuesList" style="flex: 1; height: 100%;">
+                    <div class="empty-state">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <h3>No Active Issues</h3>
+                        <p>System is running healthy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Issue Details Modal -->
+    <div id="issueModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Issue Details</h2>
+                <button class="close-btn" id="closeIssueModal">&times;</button>
+            </div>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+    
+    <!-- Approval Modal -->
+    <div id="approvalModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">⚠️ Action Approval Required</h2>
+                <button class="close-btn" id="closeApprovalModal">&times;</button>
+            </div>
+            <div id="approvalBody"></div>
+        </div>
+    </div>
+    
+    <!-- AI Prompt Modal -->
+    <div id="aiPromptModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">🤖 AI Assistant</h2>
+                <button class="close-btn" id="closeAIPromptModal">&times;</button>
+            </div>
+            <div id="aiPromptBody">
+                <div style="margin-bottom: 20px;">
+                    <p>Ask the AI to perform system actions or analyze issues:</p>
+                    <textarea id="aiPromptInput" style="width: 100%; height: 120px; padding: 12px; border: 2px solid #e2e8f0; border-radius: 8px; font-family: inherit;" placeholder="Example: Check disk usage and clean up temporary files..."></textarea>
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <button class="btn btn-primary" id="submitAIPromptBtn">Submit to AI</button>
+                    <button class="btn" id="cancelAIPromptBtn" style="background: #a0aec0; color: white;">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Session Management Modal -->
+    <div id="sessionModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">📊 Session Management</h2>
+                <button class="close-btn" id="closeSessionModal">&times;</button>
+            </div>
+            <div id="sessionBody">
+                <div style="margin-bottom: 20px;\">
+                    <h3 style="color: #667eea; margin-bottom: 15px;">Current Session</h3>
+                    <div class="session-info">
+                        <strong>Session ID:</strong> <span id="currentSessionId">--</span><br>
+                        <strong>AI Interactions:</strong> <span id="currentAiInteractions">0</span><br>
+                        <strong>Mode:</strong> <span id="currentMode">AI-First</span>
+                    </div>
+                </div>
+                
+                <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                    <button class="btn btn-primary" id="createNewSessionBtn">🆕 New Session</button>
+                    <button class="btn" id="refreshSessionListBtn" style="background: #4299e1; color: white;">🔄 Refresh List</button>
+                </div>
+                
+                <h3 style="color: #667eea; margin-bottom: 15px;">Available Sessions</h3>
+                <div id="sessionList" style="max-height: 300px; overflow-y: auto;">
+                    <div style="text-align: center; color: #999; padding: 20px;">
+                        Loading sessions...
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="js/utils.js?v=1"></script>
+    <script type="module" src="js/core/api.js?v=1"></script>
+    <script type="module" src="js/core/session.js?v=1"></script>
+    <script type="module" src="js/core/websocket.js?v=1"></script>
+    <script type="module" src="js/ui/ui.js?v=1"></script>
+    <script type="module" src="js/ui/modals.js?v=1"></script>
+    <script type="module" src="js/ui/notifications.js?v=1"></script>
+    <script type="module" src="js/actions/actions.js?v=1"></script>
+    <script type="module" src="js/main.js?v=1"></script>
+</body>
+</html>

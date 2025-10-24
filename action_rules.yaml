@@ -1,0 +1,526 @@
+# action_rules.yaml
+# Defines rules for automatic issue detection and remediation actions
+# Rules are processed in order of priority (higher priority first)
+
+version: "1.1"
+description: "System Health Monitoring and Auto-Remediation Rules"
+last_updated: "2024-01-15"
+
+# Global configuration
+config:
+  scan_interval: 300  # seconds between full system scans
+  max_auto_fix_attempts: 3
+  require_approval_for: ["high_risk", "data_modification", "service_restart"]
+  log_level: "INFO"
+  ai_enhancement: true
+
+# Rule categories
+categories:
+  disk:
+    name: "Disk & Storage"
+    priority: 90
+    enabled: true
+    
+  memory:
+    name: "Memory & RAM" 
+    priority: 85
+    enabled: true
+    
+  cpu:
+    name: "CPU & Processing"
+    priority: 80
+    enabled: true
+    
+  network:
+    name: "Network & Connectivity"
+    priority: 75
+    enabled: true
+    
+  security:
+    name: "Security & Access"
+    priority: 95
+    enabled: true
+    
+  application:
+    name: "Application & Services"
+    priority: 70
+    enabled: true
+
+# Detection rules
+detection_rules:
+  
+  # Disk-related rules
+  - id: "disk_usage_high"
+    name: "High Disk Usage"
+    category: "disk"
+    description: "Disk usage exceeds threshold"
+    priority: 85
+    enabled: true
+    conditions:
+      - metric: "disk.usage_percent"
+        operator: ">="
+        threshold: 85
+        duration: 300  # 5 minutes
+    severity: "high"
+    tags: ["storage", "performance"]
+    
+  - id: "disk_usage_critical"
+    name: "Critical Disk Usage"
+    category: "disk"
+    description: "Disk usage critically high"
+    priority: 95
+    enabled: true
+    conditions:
+      - metric: "disk.usage_percent"
+        operator: ">="
+        threshold: 95
+        duration: 60  # 1 minute
+    severity: "critical"
+    tags: ["storage", "urgent"]
+    
+  - id: "inode_usage_high"
+    name: "High Inode Usage"
+    category: "disk"
+    description: "Inode usage exceeds threshold"
+    priority: 80
+    enabled: true
+    conditions:
+      - metric: "disk.inode_usage_percent"
+        operator: ">="
+        threshold: 90
+        duration: 600
+    severity: "high"
+    tags: ["storage", "filesystem"]
+
+  # Memory-related rules
+  - id: "memory_usage_high"
+    name: "High Memory Usage"
+    category: "memory"
+    description: "Memory usage exceeds threshold"
+    priority: 80
+    enabled: true
+    conditions:
+      - metric: "memory.usage_percent"
+        operator: ">="
+        threshold: 85
+        duration: 300
+    severity: "high"
+    tags: ["performance", "resources"]
+    
+  - id: "memory_swap_high"
+    name: "High Swap Usage"
+    category: "memory"
+    description: "Swap usage is high indicating memory pressure"
+    priority: 75
+    enabled: true
+    conditions:
+      - metric: "memory.swap_usage_percent"
+        operator: ">="
+        threshold: 50
+        duration: 600
+    severity: "medium"
+    tags: ["performance", "resources"]
+
+  # CPU-related rules
+  - id: "cpu_usage_high"
+    name: "High CPU Usage"
+    category: "cpu"
+    description: "CPU usage exceeds threshold for extended period"
+    priority: 75
+    enabled: true
+    conditions:
+      - metric: "cpu.usage_percent"
+        operator: ">="
+        threshold: 90
+        duration: 300
+    severity: "high"
+    tags: ["performance", "processing"]
+    
+  - id: "cpu_load_high"
+    name: "High System Load"
+    category: "cpu"
+    description: "System load average is high relative to CPU cores"
+    priority: 70
+    enabled: true
+    conditions:
+      - metric: "cpu.load_15min"
+        operator: ">"
+        threshold: 2.0  # 2x CPU core count
+        duration: 900
+    severity: "medium"
+    tags: ["performance", "load"]
+
+  # Network-related rules
+  - id: "network_high_error_rate"
+    name: "High Network Error Rate"
+    category: "network"
+    description: "Network interface showing high error rates"
+    priority: 65
+    enabled: true
+    conditions:
+      - metric: "network.error_rate"
+        operator: ">"
+        threshold: 1.0  # 1% error rate
+        duration: 300
+    severity: "medium"
+    tags: ["connectivity", "reliability"]
+    
+  - id: "port_not_listening"
+    name: "Essential Port Not Listening"
+    category: "network"
+    description: "Required service port is not listening"
+    priority: 80
+    enabled: true
+    conditions:
+      - metric: "network.port_listening"
+        operator: "=="
+        threshold: false
+        port: 8000  # Example: application port
+    severity: "critical"
+    tags: ["service", "availability"]
+
+  # Security-related rules
+  - id: "failed_login_attempts"
+    name: "Multiple Failed Login Attempts"
+    category: "security"
+    description: "Multiple failed login attempts detected"
+    priority: 90
+    enabled: true
+    conditions:
+      - metric: "security.failed_logins"
+        operator: ">="
+        threshold: 5
+        duration: 300
+    severity: "high"
+    tags: ["security", "authentication"]
+    
+  - id: "ssh_root_login"
+    name: "SSH Root Login Attempt"
+    category: "security"
+    description: "SSH root login attempt detected"
+    priority: 85
+    enabled: true
+    conditions:
+      - metric: "security.ssh_root_login"
+        operator: "=="
+        threshold: true
+    severity: "medium"
+    tags: ["security", "ssh"]
+
+  # Application-related rules
+  - id: "service_not_running"
+    name: "Essential Service Not Running"
+    category: "application"
+    description: "Required system service is not running"
+    priority: 85
+    enabled: true
+    conditions:
+      - metric: "service.running"
+        operator: "=="
+        threshold: false
+        service_name: "nginx"  # Example service
+    severity: "critical"
+    tags: ["service", "availability"]
+    
+  - id: "high_process_count"
+    name: "High Process Count"
+    category: "application"
+    description: "Number of running processes is unusually high"
+    priority: 60
+    enabled: true
+    conditions:
+      - metric: "system.process_count"
+        operator: ">"
+        threshold: 500
+        duration: 600
+    severity: "warning"
+    tags: ["resources", "processes"]
+
+# Remediation actions
+remediation_actions:
+  
+  # Disk cleanup actions
+  - id: "cleanup_log_files"
+    name: "Clean Up Log Files"
+    description: "Remove old log files to free up disk space"
+    category: "disk"
+    risk_level: "low"
+    requires_approval: false
+    enabled: true
+    triggers: ["disk_usage_high", "disk_usage_critical"]
+    commands:
+      - "find /var/log -name \"*.log\" -type f -mtime +7 -exec rm -f {} \\;"
+      - "find /tmp -name \"*.tmp\" -type f -mtime +1 -exec rm -f {} \\;"
+      - "journalctl --vacuum-time=7d"
+    pre_conditions:
+      - "disk.usage_percent >= 80"
+    post_conditions:
+      - "disk.usage_percent < 80"
+    timeout: 300
+    
+  - id: "cleanup_docker_images"
+    name: "Clean Up Docker Images"
+    description: "Remove unused Docker images and containers"
+    category: "disk"
+    risk_level: "low"
+    requires_approval: false
+    enabled: true
+    triggers: ["disk_usage_high"]
+    commands:
+      - "docker system prune -f"
+      - "docker image prune -a -f"
+    pre_conditions:
+      - "docker.available == true"
+    timeout: 600
+
+  # Memory optimization actions
+  - id: "clear_memory_cache"
+    name: "Clear Memory Cache"
+    description: "Clear system page cache and slab objects"
+    category: "memory"
+    risk_level: "low"
+    requires_approval: false
+    enabled: true
+    triggers: ["memory_usage_high"]
+    commands:
+      - "sync"
+      - "echo 3 > /proc/sys/vm/drop_caches"
+    timeout: 30
+    
+  - id: "restart_memory_hog_process"
+    name: "Restart Memory-Intensive Process"
+    description: "Identify and restart process consuming excessive memory"
+    category: "memory"
+    risk_level: "medium"
+    requires_approval: true
+    enabled: true
+    triggers: ["memory_usage_high"]
+    commands:
+      - "PID=$(ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem | head -n 2 | tail -n 1 | awk '{print $1}')"
+      - "SERVICE_NAME=$(ps -p $PID -o comm= | xargs basename)"
+      - "systemctl restart $SERVICE_NAME"
+    pre_conditions:
+      - "memory.usage_percent >= 90"
+    timeout: 60
+
+  # CPU optimization actions
+  - id: "adjust_cpu_governor"
+    name: "Adjust CPU Governor"
+    description: "Change CPU governor to performance mode"
+    category: "cpu"
+    risk_level: "low"
+    requires_approval: false
+    enabled: true
+    triggers: ["cpu_usage_high"]
+    commands:
+      - "echo performance | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor"
+    timeout: 30
+    
+  - id: "kill_runaway_process"
+    name: "Terminate Runaway Process"
+    description: "Identify and terminate process consuming excessive CPU"
+    category: "cpu"
+    risk_level: "medium"
+    requires_approval: true
+    enabled: true
+    triggers: ["cpu_usage_high"]
+    commands:
+      - "PID=$(ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%cpu | head -n 2 | tail -n 1 | awk '{print $1}')"
+      - "kill -9 $PID"
+    pre_conditions:
+      - "cpu.usage_percent >= 95"
+    timeout: 60
+
+  # Service management actions
+  - id: "restart_failed_service"
+    name: "Restart Failed Service"
+    description: "Restart essential system service that has stopped"
+    category: "application"
+    risk_level: "medium"
+    requires_approval: false
+    enabled: true
+    triggers: ["service_not_running"]
+    commands:
+      - "systemctl restart nginx"
+      - "systemctl status nginx"
+    retry_attempts: 3
+    retry_delay: 10
+    timeout: 120
+    
+  - id: "reload_service_config"
+    name: "Reload Service Configuration"
+    description: "Reload service configuration without full restart"
+    category: "application"
+    risk_level: "low"
+    requires_approval: false
+    enabled: true
+    triggers: ["service_not_running"]
+    commands:
+      - "systemctl reload nginx"
+    fallback_action: "restart_failed_service"
+    timeout: 60
+
+  # Network troubleshooting actions
+  - id: "restart_network_service"
+    name: "Restart Network Service"
+    description: "Restart network manager service"
+    category: "network"
+    risk_level: "medium"
+    requires_approval: true
+    enabled: true
+    triggers: ["network_high_error_rate"]
+    commands:
+      - "systemctl restart NetworkManager"
+    timeout: 120
+    
+  - id: "flush_dns_cache"
+    name: "Flush DNS Cache"
+    description: "Clear system DNS cache"
+    category: "network"
+    risk_level: "low"
+    requires_approval: false
+    enabled: true
+    triggers: ["network_high_error_rate"]
+    commands:
+      - "systemctl restart systemd-resolved"
+    timeout: 30
+
+  # Security actions
+  - id: "block_suspicious_ip"
+    name: "Block Suspicious IP"
+    description: "Block IP address with multiple failed login attempts"
+    category: "security"
+    risk_level: "medium"
+    requires_approval: true
+    enabled: true
+    triggers: ["failed_login_attempts"]
+    commands:
+      - "iptables -A INPUT -s ${OFFENDING_IP} -j DROP"
+      - "echo \"Blocked IP: ${OFFENDING_IP}\" >> /var/log/security.log"
+    timeout: 30
+    
+  - id: "disable_root_ssh"
+    name: "Disable Root SSH Login"
+    description: "Temporarily disable root SSH login"
+    category: "security"
+    risk_level: "medium"
+    requires_approval: true
+    enabled: true
+    triggers: ["ssh_root_login"]
+    commands:
+      - "sed -i 's/PermitRootLogin yes/PermitRootLogin no/g' /etc/ssh/sshd_config"
+      - "systemctl reload sshd"
+    timeout: 60
+
+# Action sequences for complex remediations
+action_sequences:
+  - id: "comprehensive_disk_cleanup"
+    name: "Comprehensive Disk Cleanup"
+    description: "Multi-step disk cleanup procedure"
+    category: "disk"
+    risk_level: "low"
+    requires_approval: false
+    enabled: true
+    sequence:
+      - "cleanup_log_files"
+      - "cleanup_docker_images"
+      - "clear_memory_cache"  # Helps with disk caching
+    timeout: 900
+    
+  - id: "service_recovery_sequence"
+    name: "Service Recovery Sequence"
+    description: "Progressive service recovery steps"
+    category: "application"
+    risk_level: "medium"
+    requires_approval: false
+    enabled: true
+    sequence:
+      - "reload_service_config"
+      - "restart_failed_service"
+    conditions:
+      - "service.running == false"
+    timeout: 300
+
+# AI-enhanced rule suggestions
+ai_enhancements:
+  enabled: true
+  learning_mode: true
+  suggestion_confidence_threshold: 0.8
+  auto_apply_safe_suggestions: false
+  
+  # Patterns for AI to learn from
+  learned_patterns:
+    - pattern: "disk_usage_high_followed_by_memory_usage_high"
+      conditions: ["disk_usage_high", "memory_usage_high"]
+      suggested_action: "comprehensive_disk_cleanup"
+      confidence: 0.75
+      
+    - pattern: "cpu_high_during_business_hours"
+      conditions: ["cpu_usage_high"]
+      time_constraint: "09:00-17:00"
+      suggested_action: "adjust_cpu_governor"
+      confidence: 0.82
+
+# Notification rules
+notifications:
+  email:
+    enabled: false
+    smtp_server: "smtp.example.com"
+    recipients: ["admin@example.com"]
+    
+  slack:
+    enabled: false
+    webhook_url: "https://hooks.slack.com/services/..."
+    channel: "#system-alerts"
+    
+  webhook:
+    enabled: true
+    endpoints:
+      - "http://localhost:8000/api/notifications"
+  
+  rules:
+    - severity: "critical"
+      channels: ["webhook", "slack"]
+      immediate: true
+      
+    - severity: "high" 
+      channels: ["webhook"]
+      immediate: true
+      
+    - severity: "medium"
+      channels: ["webhook"]
+      immediate: false
+      batch_interval: 300
+
+# Escalation policies
+escalation:
+  levels:
+    - level: 1
+      delay_minutes: 5
+      actions: ["auto_remediate_low_risk"]
+      notify: ["webhook"]
+      
+    - level: 2
+      delay_minutes: 15
+      actions: ["auto_remediate_medium_risk", "request_approval"]
+      notify: ["webhook", "slack"]
+      
+    - level: 3
+      delay_minutes: 60
+      actions: ["notify_admin", "create_ticket"]
+      notify: ["webhook", "slack", "email"]
+
+# Maintenance windows
+maintenance_windows:
+  - name: "Weekly Maintenance"
+    description: "Regular system maintenance window"
+    schedule: "0 2 * * 0"  # Sundays at 2 AM
+    duration: 240  # 4 hours
+    actions_enabled: false
+    notifications_enabled: false
+    
+  - name: "Business Hours"
+    description: "Standard business hours"
+    schedule: "0 9-17 * * 1-5"  # Mon-Fri 9AM-5PM
+    actions_enabled: true
+    notifications_enabled: true

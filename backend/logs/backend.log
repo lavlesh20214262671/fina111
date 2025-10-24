@@ -1,0 +1,934 @@
+2025-10-23T08:52:42.273Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T08:54:06.333Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T08:55:14.111Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T08:55:25.198Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T08:55:25.206Z - INFO - WebSocket server initialized
+2025-10-23T08:55:25.208Z - INFO - Server is running on port 8000
+2025-10-23T08:58:58.707Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T08:59:58.087Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T08:59:58.094Z - INFO - WebSocket server initialized
+2025-10-23T08:59:58.096Z - INFO - Server is running on port 8000
+2025-10-23T09:00:10.938Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:00:15.825Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T09:00:15.832Z - INFO - WebSocket server initialized
+2025-10-23T09:00:15.834Z - INFO - Server is running on port 8000
+2025-10-23T09:01:45.011Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:02:18.711Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T09:02:18.718Z - INFO - WebSocket server initialized
+2025-10-23T09:02:18.720Z - INFO - Server is running on port 8000
+2025-10-23T09:05:01.066Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:05:33.079Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T09:05:33.086Z - INFO - WebSocket server initialized
+2025-10-23T09:05:33.088Z - INFO - Server is running on port 8000
+2025-10-23T09:06:12.624Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:07:43.463Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T09:07:43.470Z - INFO - WebSocket server initialized
+2025-10-23T09:07:43.472Z - INFO - Server is running on port 8000
+2025-10-23T09:08:23.786Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:09:25.733Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T09:09:25.740Z - INFO - WebSocket server initialized
+2025-10-23T09:09:25.742Z - INFO - Server is running on port 8000
+2025-10-23T09:10:02.786Z - INFO - ✅ WebSocket client connected
+2025-10-23T09:10:15.859Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:13:22.336Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:13:26.062Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:13:38.486Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T09:13:38.494Z - INFO - WebSocket server initialized
+2025-10-23T09:13:38.496Z - INFO - Server is running on port 8000
+2025-10-23T09:14:24.247Z - INFO - ✅ WebSocket client connected
+2025-10-23T09:15:18.356Z - INFO - ✅ WebSocket client connected
+2025-10-23T09:20:42.838Z - ERROR - Failed to get scan status: {"code":"ERR_MODULE_NOT_FOUND","url":"file:///home/ubuntu/ollama/final-node/backend/watcher/index.js"}
+2025-10-23T09:20:49.760Z - INFO - ✅ WebSocket client connected
+2025-10-23T09:31:51.490Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T09:32:38.257Z - INFO - SIGTERM received. Shutting down gracefully...
+2025-10-23T09:32:52.166Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T09:32:52.173Z - INFO - WebSocket server initialized
+2025-10-23T09:32:52.175Z - INFO - Server is running on port 8000
+2025-10-23T09:33:10.414Z - INFO - ✅ WebSocket client connected
+2025-10-23T09:33:38.424Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:33:55.547Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:33:56.895Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T09:34:19.870Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T09:34:28.643Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T09:34:28.650Z - INFO - WebSocket server initialized
+2025-10-23T09:34:28.652Z - INFO - Server is running on port 8000
+2025-10-23T09:34:39.086Z - ERROR - Failed to get scan status: {"code":"ERR_MODULE_NOT_FOUND"}
+2025-10-23T09:38:18.074Z - INFO - ✅ WebSocket client connected
+2025-10-23T09:57:32.453Z - INFO - ✅ WebSocket client connected
+2025-10-23T10:02:09.780Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T10:02:11.008Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T10:02:12.164Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T10:02:34.803Z - INFO - WebSocket client disconnected
+2025-10-23T10:02:34.804Z - INFO - Server closed.
+2025-10-23T10:06:54.534Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T10:06:54.541Z - INFO - WebSocket server initialized
+2025-10-23T10:06:54.543Z - INFO - Server is running on port 8000
+2025-10-23T10:07:13.289Z - INFO - ✅ WebSocket client connected
+2025-10-23T10:07:29.919Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T10:07:44.701Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T10:07:47.125Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T10:08:06.027Z - INFO - Server closed.
+2025-10-23T10:09:55.831Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T10:09:55.838Z - INFO - WebSocket server initialized
+2025-10-23T10:09:55.840Z - INFO - Server is running on port 8000
+2025-10-23T10:10:39.418Z - INFO - ✅ WebSocket client connected
+2025-10-23T10:10:48.874Z - ERROR - Failed to get scan status: {}
+2025-10-23T10:11:11.253Z - ERROR - Failed to get scan status: {}
+2025-10-23T10:12:41.897Z - ERROR - Failed to get scan status: {}
+2025-10-23T10:12:58.985Z - ERROR - Failed to get scan status: {}
+2025-10-23T10:13:24.113Z - INFO - SIGTERM received. Shutting down gracefully...
+2025-10-23T10:13:24.120Z - INFO - Server closed.
+2025-10-23T10:16:03.737Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T10:16:03.745Z - INFO - WebSocket server initialized
+2025-10-23T10:16:03.747Z - INFO - Server is running on port 8000
+2025-10-23T10:19:53.548Z - INFO - ✅ WebSocket client connected
+2025-10-23T10:29:49.992Z - INFO - Initialized new session 33c8e7d7-5c41-48a9-9916-d0580ba92043
+2025-10-23T10:29:49.994Z - INFO - 🆕 New Session Started: 33c8e7d7-5c41-48a9-9916-d0580ba92043
+2025-10-23T10:29:49.997Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T10:30:49.089Z - INFO - SIGTERM received. Shutting down gracefully...
+2025-10-23T10:31:05.178Z - INFO - Server closed.
+2025-10-23T10:32:22.764Z - INFO - Initialized new session 7464ed8c-26bd-43d5-b8a4-a73117a5fbdd
+2025-10-23T10:32:22.765Z - INFO - 🆕 New Session Started: 7464ed8c-26bd-43d5-b8a4-a73117a5fbdd
+2025-10-23T10:32:22.765Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T10:32:22.772Z - INFO - 📋 No action_rules.yaml found - AI will work without reference
+2025-10-23T10:32:22.773Z - INFO - WebSocket server initialized
+2025-10-23T10:32:22.774Z - INFO - Server is running on port 8000
+2025-10-23T10:32:57.671Z - INFO - 📍 Issue: Memory usage 5.2%
+2025-10-23T10:32:58.691Z - INFO - 📍 Issue: Load 0.6%
+2025-10-23T10:32:59.065Z - INFO - 📍 Issue: Found large file /usr/share/ollama/.ollama/models/blobs/sha256-68701e9ffaab69e42827524f604bf71b375b7ed8f0c59f6a8c3d646c963b3e2c (9.79GB)
+2025-10-23T10:32:59.065Z - INFO - 📍 Issue: Found large file /usr/local/lib/ollama/cuda_v12/libggml-cuda.so (1.46GB)
+2025-10-23T10:32:59.070Z - INFO - 📍 Issue: Old log file /var/log/backup/backup/unattended-upgrades/unattended-upgrades-shutdown.log (0)
+2025-10-23T10:32:59.081Z - INFO - 📍 Issue: 0 zombies found
+2025-10-23T10:32:59.101Z - INFO - 📍 Issue: ● failed
+2025-10-23T10:33:00.179Z - INFO - 📍 Issue: 1 service(s) failed
+2025-10-23T10:33:11.162Z - INFO - ✅ WebSocket client connected
+2025-10-23T10:35:28.264Z - INFO - ✅ WebSocket client connected
+2025-10-23T10:35:28.421Z - INFO - ✅ WebSocket client connected
+2025-10-23T11:02:04.652Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:02:05.802Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:02:06.797Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:02:40.571Z - INFO - WebSocket client disconnected
+2025-10-23T11:04:43.392Z - INFO - Initialized new session bd50ebfe-282c-49fe-96fe-825a0a2c0c5d
+2025-10-23T11:04:43.395Z - INFO - 🆕 New Session Started: bd50ebfe-282c-49fe-96fe-825a0a2c0c5d
+2025-10-23T11:04:43.398Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T11:05:06.843Z - INFO - Initialized new session 388815e4-b77e-40ac-bd7a-ddefadc76451
+2025-10-23T11:05:06.847Z - INFO - 🆕 New Session Started: 388815e4-b77e-40ac-bd7a-ddefadc76451
+2025-10-23T11:05:06.849Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T11:05:28.317Z - INFO - Initialized new session 875201ee-f73c-45c6-95eb-7abd43356959
+2025-10-23T11:05:28.318Z - INFO - 🆕 New Session Started: 875201ee-f73c-45c6-95eb-7abd43356959
+2025-10-23T11:05:28.318Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T11:05:28.349Z - INFO - ✅ Action rules loaded from /home/ubuntu/ollama/final-node/action_rules.yaml
+2025-10-23T11:05:28.350Z - INFO - WebSocket server initialized
+2025-10-23T11:05:28.350Z - INFO - Controller loop started (interval=60s)
+2025-10-23T11:05:28.351Z - INFO - Server is running on port 8000
+2025-10-23T11:06:10.526Z - INFO - 📍 Issue: Load 0.5%
+2025-10-23T11:06:10.897Z - INFO - 📍 Issue: Found large file /usr/share/ollama/.ollama/models/blobs/sha256-68701e9ffaab69e42827524f604bf71b375b7ed8f0c59f6a8c3d646c963b3e2c (9.79GB)
+2025-10-23T11:06:10.897Z - INFO - 📍 Issue: Found large file /usr/local/lib/ollama/cuda_v12/libggml-cuda.so (1.46GB)
+2025-10-23T11:06:10.902Z - INFO - 📍 Issue: Old log file /var/log/backup/backup/unattended-upgrades/unattended-upgrades-shutdown.log (0)
+2025-10-23T11:06:10.933Z - INFO - 📍 Issue: ● failed
+2025-10-23T11:06:12.011Z - INFO - 📍 Issue: 1 service(s) failed
+2025-10-23T11:06:28.354Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:06:28.367Z - INFO - Controller C health check started
+2025-10-23T11:10:48.873Z - INFO - Initialized new session c93e36b1-f008-477d-9cda-95bbfc165a2d
+2025-10-23T11:10:48.874Z - INFO - 🆕 New Session Started: c93e36b1-f008-477d-9cda-95bbfc165a2d
+2025-10-23T11:10:48.874Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T11:10:48.906Z - INFO - ✅ Action rules loaded from /home/ubuntu/ollama/final-node/action_rules.yaml
+2025-10-23T11:10:48.906Z - INFO - WebSocket server initialized
+2025-10-23T11:10:48.907Z - INFO - Controller loop started (interval=60s)
+2025-10-23T11:10:48.908Z - INFO - Server is running on port 8000
+2025-10-23T11:10:55.380Z - INFO - 📍 Issue: Load 0.4%
+2025-10-23T11:10:55.750Z - INFO - 📍 Issue: Found large file /usr/share/ollama/.ollama/models/blobs/sha256-68701e9ffaab69e42827524f604bf71b375b7ed8f0c59f6a8c3d646c963b3e2c (9.79GB)
+2025-10-23T11:10:55.750Z - INFO - 📍 Issue: Found large file /usr/local/lib/ollama/cuda_v12/libggml-cuda.so (1.46GB)
+2025-10-23T11:10:55.755Z - INFO - 📍 Issue: Old log file /var/log/backup/backup/unattended-upgrades/unattended-upgrades-shutdown.log (0)
+2025-10-23T11:10:55.785Z - INFO - 📍 Issue: ● failed
+2025-10-23T11:10:56.862Z - INFO - 📍 Issue: 1 service(s) failed
+2025-10-23T11:11:04.623Z - INFO - ✅ WebSocket client connected
+2025-10-23T11:11:48.917Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:11:48.931Z - INFO - Controller C health check started
+2025-10-23T11:11:48.932Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:11:48.932Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:11:48.932Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:11:48.936Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:12:48.928Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:12:48.930Z - INFO - Controller C health check started
+2025-10-23T11:12:48.930Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:12:48.930Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:12:48.930Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:12:48.931Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:13:48.933Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:13:48.935Z - INFO - Controller C health check started
+2025-10-23T11:13:48.935Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:13:48.935Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:13:48.936Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:13:48.936Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:14:48.935Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:14:48.937Z - INFO - Controller C health check started
+2025-10-23T11:14:48.937Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:14:48.937Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:14:48.938Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:14:48.938Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:15:48.940Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:15:48.942Z - INFO - Controller C health check started
+2025-10-23T11:15:48.942Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:15:48.942Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:15:48.942Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:15:48.943Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:16:48.950Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:16:48.952Z - INFO - Controller C health check started
+2025-10-23T11:16:48.952Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:16:48.953Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:16:48.953Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:16:48.953Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:17:48.960Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:17:48.962Z - INFO - Controller C health check started
+2025-10-23T11:17:48.962Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:17:48.962Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:17:48.962Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:17:48.963Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:18:48.970Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:18:48.973Z - INFO - Controller C health check started
+2025-10-23T11:18:48.973Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:18:48.973Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:18:48.973Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:18:48.974Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:19:48.981Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:19:48.983Z - INFO - Controller C health check started
+2025-10-23T11:19:48.983Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:19:48.983Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:19:48.984Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:19:48.985Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:20:24.589Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:20:25.850Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:20:26.852Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:20:48.990Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:20:48.992Z - ERROR - [Auto] Controller C health check failed: fetch failed
+2025-10-23T11:20:52.005Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:20:52.782Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:20:53.476Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:20:54.081Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:21:53.582Z - INFO - Initialized new session 21a1d78e-f1c2-445f-953c-5e02bed3c2ff
+2025-10-23T11:21:53.583Z - INFO - 🆕 New Session Started: 21a1d78e-f1c2-445f-953c-5e02bed3c2ff
+2025-10-23T11:21:53.583Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T11:21:53.615Z - INFO - ✅ Action rules loaded from /home/ubuntu/ollama/final-node/action_rules.yaml
+2025-10-23T11:21:53.616Z - INFO - WebSocket server initialized
+2025-10-23T11:21:53.616Z - INFO - Controller loop started (interval=60s)
+2025-10-23T11:21:53.617Z - INFO - Server is running on port 8000
+2025-10-23T11:22:22.646Z - INFO - ✅ WebSocket client connected
+2025-10-23T11:22:53.617Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:22:53.631Z - INFO - Controller C health check started
+2025-10-23T11:22:53.632Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:22:53.632Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:22:53.632Z - INFO - Controller C health check finished. active_issues=0
+2025-10-23T11:22:53.637Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:23:53.617Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:23:53.619Z - INFO - Controller C health check started
+2025-10-23T11:23:53.620Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:23:53.620Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:23:53.620Z - INFO - Controller C health check finished. active_issues=0
+2025-10-23T11:23:53.621Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:24:53.619Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:24:53.621Z - INFO - Controller C health check started
+2025-10-23T11:24:53.621Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:24:53.622Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:24:53.622Z - INFO - Controller C health check finished. active_issues=0
+2025-10-23T11:24:53.623Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:25:53.619Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:25:53.621Z - INFO - Controller C health check started
+2025-10-23T11:25:53.621Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:25:53.622Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:25:53.622Z - INFO - Controller C health check finished. active_issues=0
+2025-10-23T11:25:53.623Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:26:53.620Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:26:53.622Z - INFO - Controller C health check started
+2025-10-23T11:26:58.632Z - INFO - call_sim_a: 200 OK (duration=5.01s)
+2025-10-23T11:26:58.632Z - INFO - 📍 Issue: A responded in 5.01s
+2025-10-23T11:26:58.633Z - INFO - Controller: A OK (dur=5.01s)
+2025-10-23T11:26:58.634Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:26:58.634Z - INFO - Controller C health check finished. active_issues=1
+2025-10-23T11:26:58.635Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:27:53.622Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:27:53.623Z - INFO - Controller C health check started
+2025-10-23T11:27:58.627Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:27:58.627Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:27:58.629Z - INFO - Controller: A OK (dur=5.01s)
+2025-10-23T11:28:13.631Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:28:13.631Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:28:13.631Z - INFO - Controller C health check finished. active_issues=3
+2025-10-23T11:28:13.632Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:28:13.633Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:28:13.633Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:28:53.623Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:28:53.624Z - INFO - Controller C health check started
+2025-10-23T11:28:58.627Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:28:58.627Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:28:58.628Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T11:29:13.629Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:29:13.630Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:29:13.630Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:29:13.630Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:29:13.630Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:29:13.631Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:29:53.624Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:29:53.625Z - INFO - Controller C health check started
+2025-10-23T11:29:58.628Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:29:58.628Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:29:58.629Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T11:30:13.630Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:30:13.630Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:30:13.630Z - INFO - Controller C health check finished. active_issues=9
+2025-10-23T11:30:13.631Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:30:13.632Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:30:13.632Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:30:53.625Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:30:53.626Z - INFO - Controller C health check started
+2025-10-23T11:30:58.629Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:30:58.629Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:30:58.630Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T11:31:13.630Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:31:13.631Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:31:13.631Z - INFO - Controller C health check finished. active_issues=12
+2025-10-23T11:31:13.631Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:31:13.632Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:31:13.632Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:31:53.626Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:31:53.627Z - INFO - Controller C health check started
+2025-10-23T11:31:58.630Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:31:58.630Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:31:58.631Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T11:32:13.631Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:32:13.631Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:32:13.631Z - INFO - Controller C health check finished. active_issues=15
+2025-10-23T11:32:13.632Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:32:13.633Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:32:13.633Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:32:53.627Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:32:53.628Z - INFO - Controller C health check started
+2025-10-23T11:32:58.631Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:32:58.631Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:32:58.632Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T11:33:13.632Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:33:13.632Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:33:13.632Z - INFO - Controller C health check finished. active_issues=18
+2025-10-23T11:33:13.633Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:33:13.634Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:33:13.634Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:33:53.628Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:33:53.629Z - INFO - Controller C health check started
+2025-10-23T11:33:58.632Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:33:58.633Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:33:58.633Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T11:34:13.635Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:34:13.635Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:34:13.635Z - INFO - Controller C health check finished. active_issues=21
+2025-10-23T11:34:13.636Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:34:13.636Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:34:13.637Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:34:53.629Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:34:53.630Z - INFO - Controller C health check started
+2025-10-23T11:34:58.634Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:34:58.634Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:34:58.635Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T11:35:13.636Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:35:13.636Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:35:13.636Z - INFO - Controller C health check finished. active_issues=24
+2025-10-23T11:35:13.637Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:35:13.637Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:35:13.637Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:35:53.630Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:35:53.631Z - INFO - Controller C health check started
+2025-10-23T11:35:58.634Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:35:58.634Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:35:58.635Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T11:36:13.635Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:36:13.635Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:36:13.635Z - INFO - Controller C health check finished. active_issues=27
+2025-10-23T11:36:13.636Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:36:13.637Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:36:13.637Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:36:53.631Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:36:53.632Z - INFO - Controller C health check started
+2025-10-23T11:36:58.634Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:36:58.634Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:36:58.636Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T11:37:13.637Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:37:13.637Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:37:13.637Z - INFO - Controller C health check finished. active_issues=30
+2025-10-23T11:37:13.638Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:37:13.638Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:37:13.639Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:37:53.631Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:37:53.633Z - INFO - Controller C health check started
+2025-10-23T11:37:58.635Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T11:37:58.635Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T11:37:58.636Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T11:38:13.637Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:38:13.637Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:38:13.637Z - INFO - Controller C health check finished. active_issues=33
+2025-10-23T11:38:13.638Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:38:13.638Z - WARN - call_sim_b: failed or timed out: This operation was aborted
+2025-10-23T11:38:13.638Z - INFO - 📍 Issue: B did not respond within 15s: This operation was aborted
+2025-10-23T11:38:53.357Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:38:53.632Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:38:53.634Z - ERROR - [Auto] Controller C health check failed: fetch failed
+2025-10-23T11:38:54.155Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:38:54.738Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:38:55.318Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:38:55.847Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:38:56.349Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:38:56.912Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:38:57.436Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:38:58.044Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T11:40:36.638Z - INFO - Initialized new session c55383d9-3e73-4c9a-8276-f670a17b8329
+2025-10-23T11:40:36.639Z - INFO - 🆕 New Session Started: c55383d9-3e73-4c9a-8276-f670a17b8329
+2025-10-23T11:40:36.639Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T11:40:36.671Z - INFO - ✅ Action rules loaded from /home/ubuntu/ollama/final-node/action_rules.yaml
+2025-10-23T11:40:36.671Z - INFO - WebSocket server initialized
+2025-10-23T11:40:36.671Z - INFO - Controller loop started (interval=60s)
+2025-10-23T11:40:36.673Z - INFO - Server is running on port 8000
+2025-10-23T11:41:36.680Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:41:36.698Z - INFO - Controller C health check started
+2025-10-23T11:41:36.699Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:41:36.700Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:41:36.700Z - INFO - Controller C health check finished. active_issues=0
+2025-10-23T11:41:36.706Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:41:59.420Z - INFO - 📍 Issue: Load 0.6%
+2025-10-23T11:41:59.794Z - INFO - 📍 Issue: Found large file /usr/share/ollama/.ollama/models/blobs/sha256-68701e9ffaab69e42827524f604bf71b375b7ed8f0c59f6a8c3d646c963b3e2c (9.79GB)
+2025-10-23T11:41:59.794Z - INFO - 📍 Issue: Found large file /usr/local/lib/ollama/cuda_v12/libggml-cuda.so (1.46GB)
+2025-10-23T11:41:59.799Z - INFO - 📍 Issue: Old log file /var/log/backup/backup/unattended-upgrades/unattended-upgrades-shutdown.log (0)
+2025-10-23T11:41:59.832Z - INFO - 📍 Issue: ● failed
+2025-10-23T11:42:00.911Z - INFO - 📍 Issue: 1 service(s) failed
+2025-10-23T11:42:18.368Z - INFO - ✅ WebSocket client connected
+2025-10-23T11:42:36.691Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:42:36.693Z - INFO - Controller C health check started
+2025-10-23T11:42:36.694Z - INFO - Controller: A not running on port 5000
+2025-10-23T11:42:36.694Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:42:36.694Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T11:42:36.695Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:43:36.701Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:43:36.704Z - INFO - Controller C health check started
+2025-10-23T11:43:36.707Z - INFO - Controller: A OK (dur=0.00s)
+2025-10-23T11:43:51.709Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:43:51.713Z - WARN - call_sim_b: failed or timed out, killing B process: This operation was aborted
+2025-10-23T11:54:03.268Z - INFO - Initialized new session aae80262-49ae-43a9-95e0-28040a23419e
+2025-10-23T11:54:03.269Z - INFO - 🆕 New Session Started: aae80262-49ae-43a9-95e0-28040a23419e
+2025-10-23T11:54:03.269Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T11:54:03.301Z - INFO - ✅ Action rules loaded from /home/ubuntu/ollama/final-node/action_rules.yaml
+2025-10-23T11:54:03.302Z - INFO - WebSocket server initialized
+2025-10-23T11:54:03.302Z - INFO - Controller loop started (interval=60s)
+2025-10-23T11:54:03.303Z - INFO - Server is running on port 8000
+2025-10-23T11:54:13.833Z - INFO - 📍 Issue: Load 4.0%
+2025-10-23T11:54:14.207Z - INFO - 📍 Issue: Found large file /usr/share/ollama/.ollama/models/blobs/sha256-68701e9ffaab69e42827524f604bf71b375b7ed8f0c59f6a8c3d646c963b3e2c (9.79GB)
+2025-10-23T11:54:14.207Z - INFO - 📍 Issue: Found large file /usr/local/lib/ollama/cuda_v12/libggml-cuda.so (1.46GB)
+2025-10-23T11:54:14.213Z - INFO - 📍 Issue: Old log file /var/log/backup/backup/unattended-upgrades/unattended-upgrades-shutdown.log (0)
+2025-10-23T11:54:14.243Z - INFO - 📍 Issue: ● failed
+2025-10-23T11:54:15.321Z - INFO - 📍 Issue: 1 service(s) failed
+2025-10-23T11:55:03.312Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:55:03.326Z - INFO - Controller C health check started
+2025-10-23T11:55:03.337Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T11:55:03.337Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T11:55:18.340Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T11:55:18.343Z - WARN - call_sim_b: failed or timed out, attempting to kill B process...
+2025-10-23T11:55:18.373Z - INFO - Successfully killed process 24070 on port 5001
+2025-10-23T11:55:18.373Z - INFO - Killed processes on port 5001: 24070
+2025-10-23T11:55:18.373Z - INFO - 📍 Issue: B did not respond within 15s. Auto-kill attempted: SUCCESS
+2025-10-23T11:55:18.374Z - INFO - Successfully killed process 24070 on port 5001
+2025-10-23T11:55:18.374Z - INFO - Killed processes on port 5001: 24070
+2025-10-23T11:55:18.374Z - INFO - 📍 Issue: B did not respond within 15s and was automatically killed
+2025-10-23T11:55:18.374Z - INFO - Controller C health check finished. active_issues=9
+2025-10-23T11:55:18.375Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:56:03.321Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:56:03.323Z - INFO - Controller C health check started
+2025-10-23T11:56:03.326Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T11:56:03.326Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T11:56:03.327Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:56:03.327Z - INFO - Controller C health check finished. active_issues=10
+2025-10-23T11:56:03.328Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:56:11.135Z - INFO - ✅ WebSocket client connected
+2025-10-23T11:57:03.332Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:57:03.334Z - INFO - Controller C health check started
+2025-10-23T11:57:03.337Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T11:57:03.337Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T11:57:03.338Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:57:03.338Z - INFO - Controller C health check finished. active_issues=11
+2025-10-23T11:57:03.338Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:58:03.343Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:58:03.345Z - INFO - Controller C health check started
+2025-10-23T11:58:03.349Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T11:58:03.349Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T11:58:03.349Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:58:03.349Z - INFO - Controller C health check finished. active_issues=12
+2025-10-23T11:58:03.350Z - INFO - [Auto] Controller C response: 200
+2025-10-23T11:59:03.350Z - INFO - [Auto] Running controller C health check...
+2025-10-23T11:59:03.351Z - INFO - Controller C health check started
+2025-10-23T11:59:03.354Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T11:59:03.354Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T11:59:03.354Z - INFO - Controller: B not running on port 5001
+2025-10-23T11:59:03.354Z - INFO - Controller C health check finished. active_issues=13
+2025-10-23T11:59:03.355Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:00:03.360Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:00:03.362Z - INFO - Controller C health check started
+2025-10-23T12:00:03.364Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T12:00:03.364Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T12:00:03.364Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:00:03.364Z - INFO - Controller C health check finished. active_issues=14
+2025-10-23T12:00:03.365Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:01:03.370Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:01:03.372Z - INFO - Controller C health check started
+2025-10-23T12:01:03.374Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T12:01:03.375Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T12:01:03.375Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:01:03.375Z - INFO - Controller C health check finished. active_issues=15
+2025-10-23T12:01:03.376Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:02:03.380Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:02:03.382Z - INFO - Controller C health check started
+2025-10-23T12:02:03.384Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T12:02:03.384Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T12:02:03.385Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:02:03.385Z - INFO - Controller C health check finished. active_issues=16
+2025-10-23T12:02:03.385Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:03:03.391Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:03:03.392Z - INFO - Controller C health check started
+2025-10-23T12:03:03.395Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T12:03:03.396Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T12:03:03.396Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:03:03.396Z - INFO - Controller C health check finished. active_issues=17
+2025-10-23T12:03:03.397Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:04:03.401Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:04:03.402Z - INFO - Controller C health check started
+2025-10-23T12:04:03.405Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T12:04:03.405Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T12:04:03.405Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:04:03.405Z - INFO - Controller C health check finished. active_issues=18
+2025-10-23T12:04:03.406Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:05:03.412Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:05:03.413Z - INFO - Controller C health check started
+2025-10-23T12:05:03.415Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T12:05:03.415Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T12:05:03.415Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:05:03.416Z - INFO - Controller C health check finished. active_issues=19
+2025-10-23T12:05:03.416Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:06:03.423Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:06:03.424Z - INFO - Controller C health check started
+2025-10-23T12:06:03.426Z - WARN - Controller: A unresponsive: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+2025-10-23T12:06:03.426Z - INFO - 📍 Issue: A did not respond within 15s
+2025-10-23T12:06:03.427Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:06:03.427Z - INFO - Controller C health check finished. active_issues=20
+2025-10-23T12:06:03.427Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:06:29.488Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:06:30.228Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:06:30.736Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:06:31.208Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:06:31.668Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:06:32.162Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:06:32.659Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:06:33.176Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:06:33.682Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:07:03.433Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:07:03.434Z - ERROR - [Auto] Controller C health check failed: fetch failed
+2025-10-23T12:08:21.002Z - INFO - Initialized new session 301cc7c0-1442-4555-8212-6a842ac29aa8
+2025-10-23T12:08:21.003Z - INFO - 🆕 New Session Started: 301cc7c0-1442-4555-8212-6a842ac29aa8
+2025-10-23T12:08:21.003Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T12:08:21.035Z - INFO - ✅ Action rules loaded from /home/ubuntu/ollama/final-node/action_rules.yaml
+2025-10-23T12:08:21.036Z - INFO - WebSocket server initialized
+2025-10-23T12:08:21.036Z - INFO - Controller loop started (interval=60s)
+2025-10-23T12:08:21.037Z - INFO - Server is running on port 8000
+2025-10-23T12:09:03.342Z - INFO - 📍 Issue: Load 0.4%
+2025-10-23T12:09:03.718Z - INFO - 📍 Issue: Found large file /usr/share/ollama/.ollama/models/blobs/sha256-68701e9ffaab69e42827524f604bf71b375b7ed8f0c59f6a8c3d646c963b3e2c (9.79GB)
+2025-10-23T12:09:03.718Z - INFO - 📍 Issue: Found large file /usr/local/lib/ollama/cuda_v12/libggml-cuda.so (1.46GB)
+2025-10-23T12:09:03.723Z - INFO - 📍 Issue: Old log file /var/log/backup/backup/unattended-upgrades/unattended-upgrades-shutdown.log (0)
+2025-10-23T12:09:03.756Z - INFO - 📍 Issue: ● failed
+2025-10-23T12:09:04.836Z - INFO - 📍 Issue: 1 service(s) failed
+2025-10-23T12:09:21.046Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:09:21.060Z - INFO - Controller C health check started
+2025-10-23T12:09:21.061Z - INFO - Controller: A not running on port 5000
+2025-10-23T12:09:21.061Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:09:21.061Z - INFO - Controller C health check finished. active_issues=6
+2025-10-23T12:09:21.065Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:10:21.056Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:10:21.058Z - INFO - Controller C health check started
+2025-10-23T12:10:26.070Z - INFO - call_sim_a: 200 OK (duration=5.01s)
+2025-10-23T12:10:26.070Z - INFO - 📍 Issue: A responded in 5.01s
+2025-10-23T12:10:26.072Z - INFO - Controller: A OK (dur=5.01s)
+2025-10-23T12:10:26.072Z - INFO - 📍 Issue: A responded in 5.01s
+2025-10-23T12:10:36.060Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T12:10:36.063Z - WARN - call_sim_b: failed or timed out, attempting to kill B process...
+2025-10-23T12:10:36.094Z - INFO - Successfully killed process 25823 on port 5001
+2025-10-23T12:10:36.095Z - INFO - Killed processes on port 5001: 25823
+2025-10-23T12:10:36.095Z - INFO - 📍 Issue: B did not respond within 15s and was automatically killed
+2025-10-23T12:10:36.095Z - INFO - Controller C health check finished. active_issues=9
+2025-10-23T12:10:36.097Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:10:36.097Z - INFO - Successfully killed process 25823 on port 5001
+2025-10-23T12:10:36.097Z - INFO - Killed processes on port 5001: 25823
+2025-10-23T12:10:36.097Z - INFO - 📍 Issue: B did not respond within 15s. Auto-kill attempted: SUCCESS
+2025-10-23T12:11:21.067Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:11:21.069Z - INFO - Controller C health check started
+2025-10-23T12:11:21.070Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:11:26.074Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:11:26.074Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:11:26.075Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:11:26.075Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:11:26.075Z - INFO - Controller C health check finished. active_issues=12
+2025-10-23T12:11:26.076Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:11:47.308Z - INFO - ✅ WebSocket client connected
+2025-10-23T12:11:52.265Z - INFO - ✅ WebSocket client connected
+2025-10-23T12:12:21.071Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:12:21.072Z - INFO - Controller C health check started
+2025-10-23T12:12:21.073Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:12:26.076Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:12:26.076Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:12:26.078Z - INFO - Controller: A OK (dur=5.01s)
+2025-10-23T12:12:26.078Z - INFO - 📍 Issue: A responded in 5.01s
+2025-10-23T12:12:26.078Z - INFO - Controller C health check finished. active_issues=14
+2025-10-23T12:12:26.079Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:13:21.074Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:13:21.076Z - INFO - Controller C health check started
+2025-10-23T12:13:21.076Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:13:26.079Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:13:26.079Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:13:26.080Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:13:26.080Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:13:26.080Z - INFO - Controller C health check finished. active_issues=16
+2025-10-23T12:13:26.081Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:14:21.078Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:14:21.080Z - INFO - Controller C health check started
+2025-10-23T12:14:21.080Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:14:26.083Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:14:26.083Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:14:26.084Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:14:26.084Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:14:26.084Z - INFO - Controller C health check finished. active_issues=18
+2025-10-23T12:14:26.085Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:15:21.081Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:15:21.083Z - INFO - Controller C health check started
+2025-10-23T12:15:21.083Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:15:26.086Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:15:26.086Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:15:26.087Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:15:26.087Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:15:26.087Z - INFO - Controller C health check finished. active_issues=20
+2025-10-23T12:15:26.088Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:16:21.086Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:16:21.087Z - INFO - Controller C health check started
+2025-10-23T12:16:21.087Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:16:26.090Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:16:26.090Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:16:26.091Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:16:26.091Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:16:26.091Z - INFO - Controller C health check finished. active_issues=22
+2025-10-23T12:16:26.092Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:17:21.090Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:17:21.092Z - INFO - Controller C health check started
+2025-10-23T12:17:21.093Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:17:26.095Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:17:26.095Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:17:26.096Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:17:26.096Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:17:26.096Z - INFO - Controller C health check finished. active_issues=24
+2025-10-23T12:17:26.096Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:18:21.093Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:18:21.095Z - INFO - Controller C health check started
+2025-10-23T12:18:21.096Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:18:26.098Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:18:26.098Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:18:26.099Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:18:26.099Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:18:26.099Z - INFO - Controller C health check finished. active_issues=26
+2025-10-23T12:18:26.100Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:19:21.097Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:19:21.098Z - INFO - Controller C health check started
+2025-10-23T12:19:21.099Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:19:26.101Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:19:26.101Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:19:26.102Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:19:26.102Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:19:26.102Z - INFO - Controller C health check finished. active_issues=28
+2025-10-23T12:19:26.102Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:20:21.100Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:20:21.102Z - INFO - Controller C health check started
+2025-10-23T12:20:21.102Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:20:26.104Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:20:26.104Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:20:26.105Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:20:26.105Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:20:26.105Z - INFO - Controller C health check finished. active_issues=30
+2025-10-23T12:20:26.106Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:21:21.104Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:21:21.105Z - INFO - Controller C health check started
+2025-10-23T12:21:21.106Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:21:26.107Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:21:26.108Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:21:26.108Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:21:26.108Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:21:26.108Z - INFO - Controller C health check finished. active_issues=32
+2025-10-23T12:21:26.109Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:22:21.107Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:22:21.108Z - INFO - Controller C health check started
+2025-10-23T12:22:21.109Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:22:26.111Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:22:26.111Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:22:26.112Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:22:26.112Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:22:26.112Z - INFO - Controller C health check finished. active_issues=34
+2025-10-23T12:22:26.113Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:23:21.112Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:23:21.113Z - INFO - Controller C health check started
+2025-10-23T12:23:21.113Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:23:26.115Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:23:26.116Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:23:26.117Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:23:26.117Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:23:26.117Z - INFO - Controller C health check finished. active_issues=36
+2025-10-23T12:23:26.117Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:24:21.115Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:24:21.117Z - INFO - Controller C health check started
+2025-10-23T12:24:21.117Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:24:26.119Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:24:26.119Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:24:26.120Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:24:26.120Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:24:26.120Z - INFO - Controller C health check finished. active_issues=38
+2025-10-23T12:24:26.121Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:25:21.119Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:25:21.120Z - INFO - Controller C health check started
+2025-10-23T12:25:21.121Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:25:26.123Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:25:26.123Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:25:26.124Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:25:26.124Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:25:26.124Z - INFO - Controller C health check finished. active_issues=40
+2025-10-23T12:25:26.124Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:26:21.123Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:26:21.124Z - INFO - Controller C health check started
+2025-10-23T12:26:21.125Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:26:26.127Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:26:26.127Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:26:26.128Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:26:26.128Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:26:26.128Z - INFO - Controller C health check finished. active_issues=42
+2025-10-23T12:26:26.129Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:27:21.127Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:27:21.128Z - INFO - Controller C health check started
+2025-10-23T12:27:21.129Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:27:26.130Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:27:26.131Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:27:26.131Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:27:26.132Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:27:26.132Z - INFO - Controller C health check finished. active_issues=44
+2025-10-23T12:27:26.133Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:28:21.130Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:28:21.131Z - INFO - Controller C health check started
+2025-10-23T12:28:21.132Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:28:26.134Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:28:26.134Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:28:26.134Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:28:26.135Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:28:26.135Z - INFO - Controller C health check finished. active_issues=46
+2025-10-23T12:28:26.135Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:29:21.134Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:29:21.136Z - INFO - Controller C health check started
+2025-10-23T12:29:21.137Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:29:26.139Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:29:26.139Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:29:26.140Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:29:26.140Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:29:26.140Z - INFO - Controller C health check finished. active_issues=48
+2025-10-23T12:29:26.140Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:30:21.138Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:30:21.139Z - INFO - Controller C health check started
+2025-10-23T12:30:21.140Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:30:26.142Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:30:26.142Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:30:26.143Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:30:26.143Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:30:26.143Z - INFO - Controller C health check finished. active_issues=50
+2025-10-23T12:30:26.144Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:31:21.141Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:31:21.143Z - INFO - Controller C health check started
+2025-10-23T12:31:21.143Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:31:26.145Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:31:26.145Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:31:26.146Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:31:26.146Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:31:26.146Z - INFO - Controller C health check finished. active_issues=52
+2025-10-23T12:31:26.147Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:32:21.145Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:32:21.147Z - INFO - Controller C health check started
+2025-10-23T12:32:21.147Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:32:26.149Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:32:26.149Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:32:26.150Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:32:26.150Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:32:26.150Z - INFO - Controller C health check finished. active_issues=54
+2025-10-23T12:32:26.151Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:33:21.149Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:33:21.150Z - INFO - Controller C health check started
+2025-10-23T12:33:21.150Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:33:26.153Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:33:26.153Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:33:26.153Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:33:26.154Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:33:26.154Z - INFO - Controller C health check finished. active_issues=56
+2025-10-23T12:33:26.154Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:34:21.151Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:34:21.153Z - INFO - Controller C health check started
+2025-10-23T12:34:21.153Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:34:26.155Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:34:26.155Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:34:26.156Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:34:26.156Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:34:26.156Z - INFO - Controller C health check finished. active_issues=58
+2025-10-23T12:34:26.156Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:35:21.156Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:35:21.157Z - INFO - Controller C health check started
+2025-10-23T12:35:21.157Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:35:26.159Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:35:26.159Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:35:26.160Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:35:26.160Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:35:26.160Z - INFO - Controller C health check finished. active_issues=60
+2025-10-23T12:35:26.161Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:36:21.159Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:36:21.160Z - INFO - Controller C health check started
+2025-10-23T12:36:21.161Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:36:26.163Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:36:26.163Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:36:26.164Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:36:26.164Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:36:26.164Z - INFO - Controller C health check finished. active_issues=62
+2025-10-23T12:36:26.164Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:37:21.162Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:37:21.163Z - INFO - Controller C health check started
+2025-10-23T12:37:21.163Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:37:26.165Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:37:26.165Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:37:26.166Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:37:26.166Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:37:26.166Z - INFO - Controller C health check finished. active_issues=64
+2025-10-23T12:37:26.167Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:38:21.165Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:38:21.166Z - INFO - Controller C health check started
+2025-10-23T12:38:21.167Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:38:26.168Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:38:26.169Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:38:26.169Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:38:26.169Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:38:26.170Z - INFO - Controller C health check finished. active_issues=66
+2025-10-23T12:38:26.170Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:39:21.168Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:39:21.169Z - INFO - Controller C health check started
+2025-10-23T12:39:21.170Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:39:26.172Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:39:26.172Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:39:26.173Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:39:26.173Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:39:26.173Z - INFO - Controller C health check finished. active_issues=68
+2025-10-23T12:39:26.174Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:40:21.173Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:40:21.174Z - INFO - Controller C health check started
+2025-10-23T12:40:21.175Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:40:26.176Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:40:26.176Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:40:26.177Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:40:26.177Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:40:26.177Z - INFO - Controller C health check finished. active_issues=70
+2025-10-23T12:40:26.178Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:41:21.177Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:41:21.178Z - INFO - Controller C health check started
+2025-10-23T12:41:21.179Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:41:26.180Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:41:26.181Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:41:26.181Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:41:26.181Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:41:26.181Z - INFO - Controller C health check finished. active_issues=72
+2025-10-23T12:41:26.182Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:42:21.180Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:42:21.182Z - INFO - Controller C health check started
+2025-10-23T12:42:21.183Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:42:26.185Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:42:26.185Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:42:26.186Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:42:26.186Z - INFO - 📍 Issue: A responded in 5.00s
+2025-10-23T12:42:26.186Z - INFO - Controller C health check finished. active_issues=74
+2025-10-23T12:42:26.186Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:42:32.632Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:42:33.201Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:42:33.770Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:42:34.250Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:42:34.722Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:42:35.272Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:42:35.753Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:42:36.327Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:42:36.839Z - INFO - SIGINT received. Shutting down gracefully...
+2025-10-23T12:43:16.166Z - INFO - Initialized new session 32ce10c8-841c-4ab4-b8e0-f432471cf548
+2025-10-23T12:43:16.169Z - INFO - 🆕 New Session Started: 32ce10c8-841c-4ab4-b8e0-f432471cf548
+2025-10-23T12:43:16.171Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T12:45:08.362Z - INFO - Initialized new session bce0f2c5-94fa-4845-a016-678835d2faaa
+2025-10-23T12:45:08.363Z - INFO - 🆕 New Session Started: bce0f2c5-94fa-4845-a016-678835d2faaa
+2025-10-23T12:45:08.363Z - INFO - ✅ AI Orchestrator initialized with Ollama model qwen2.5-coder-14b-instruct-q5_k_m
+2025-10-23T12:45:08.395Z - INFO - ✅ Action rules loaded from /home/ubuntu/ollama/final-node/action_rules.yaml
+2025-10-23T12:45:08.395Z - INFO - WebSocket server initialized
+2025-10-23T12:45:08.395Z - INFO - Controller loop started (interval=60s)
+2025-10-23T12:45:08.397Z - INFO - Server is running on port 8000
+2025-10-23T12:45:16.016Z - INFO - 📍 Issue: Load 0.1%
+2025-10-23T12:45:16.386Z - INFO - 📍 Issue: Found large file /usr/share/ollama/.ollama/models/blobs/sha256-68701e9ffaab69e42827524f604bf71b375b7ed8f0c59f6a8c3d646c963b3e2c (9.79GB)
+2025-10-23T12:45:16.387Z - INFO - 📍 Issue: Found large file /usr/local/lib/ollama/cuda_v12/libggml-cuda.so (1.46GB)
+2025-10-23T12:45:16.392Z - INFO - 📍 Issue: Old log file /var/log/backup/backup/unattended-upgrades/unattended-upgrades-shutdown.log (0)
+2025-10-23T12:45:16.423Z - INFO - 📍 Issue: ● failed
+2025-10-23T12:45:17.502Z - INFO - 📍 Issue: 1 service(s) failed
+2025-10-23T12:45:28.168Z - INFO - ✅ WebSocket client connected
+2025-10-23T12:46:08.405Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:46:08.418Z - INFO - Controller C health check started
+2025-10-23T12:46:13.433Z - INFO - call_sim_a: 200 OK (duration=5.01s)
+2025-10-23T12:46:13.435Z - INFO - Controller: A OK (dur=5.02s)
+2025-10-23T12:46:23.422Z - WARN - Controller: B unresponsive: This operation was aborted
+2025-10-23T12:46:23.425Z - WARN - call_sim_b: failed or timed out, attempting to kill B process...
+2025-10-23T12:46:23.461Z - INFO - Successfully killed process 29560 on port 5001
+2025-10-23T12:46:23.461Z - INFO - Killed processes on port 5001: 29560
+2025-10-23T12:46:23.462Z - INFO - 📍 Issue: B did not respond within 15s and was automatically killed
+2025-10-23T12:46:23.462Z - INFO - Controller C health check finished. active_issues=7
+2025-10-23T12:46:23.463Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:46:23.463Z - INFO - Successfully killed process 29560 on port 5001
+2025-10-23T12:46:23.463Z - INFO - Killed processes on port 5001: 29560
+2025-10-23T12:46:23.463Z - INFO - 📍 Issue: B did not respond within 15s. Auto-kill attempted: SUCCESS
+2025-10-23T12:47:08.415Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:47:08.416Z - INFO - Controller C health check started
+2025-10-23T12:47:08.418Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:47:13.420Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:47:13.422Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:47:13.422Z - INFO - Controller C health check finished. active_issues=8
+2025-10-23T12:47:13.423Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:48:08.425Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:48:08.427Z - INFO - Controller C health check started
+2025-10-23T12:48:08.428Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:48:13.431Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:48:13.433Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:48:13.433Z - INFO - Controller C health check finished. active_issues=8
+2025-10-23T12:48:13.434Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:49:08.436Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:49:08.437Z - INFO - Controller C health check started
+2025-10-23T12:49:08.438Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:49:13.440Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:49:13.441Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:49:13.442Z - INFO - Controller C health check finished. active_issues=8
+2025-10-23T12:49:13.442Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:50:08.446Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:50:08.447Z - INFO - Controller C health check started
+2025-10-23T12:50:08.449Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:50:13.451Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:50:13.452Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:50:13.453Z - INFO - Controller C health check finished. active_issues=8
+2025-10-23T12:50:13.453Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:51:08.455Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:51:08.457Z - INFO - Controller C health check started
+2025-10-23T12:51:08.457Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:51:13.460Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:51:13.461Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:51:13.461Z - INFO - Controller C health check finished. active_issues=8
+2025-10-23T12:51:13.461Z - INFO - [Auto] Controller C response: 200
+2025-10-23T12:52:08.466Z - INFO - [Auto] Running controller C health check...
+2025-10-23T12:52:08.468Z - INFO - Controller C health check started
+2025-10-23T12:52:08.468Z - INFO - Controller: B not running on port 5001
+2025-10-23T12:52:13.471Z - INFO - call_sim_a: 200 OK (duration=5.00s)
+2025-10-23T12:52:13.471Z - INFO - Controller: A OK (dur=5.00s)
+2025-10-23T12:52:13.472Z - INFO - Controller C health check finished. active_issues=8
+2025-10-23T12:52:13.472Z - INFO - [Auto] Controller C response: 200

@@ -1,0 +1,26 @@
+{
+    "name": "system-monitor-watcher",
+    "version": "1.0.0",
+    "description": "System health monitoring and diagnostics module",
+    "main": "src/index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node src/index.js",
+        "sim-a": "node src/simulated_node.js --port 5000 --role A",
+        "sim-b": "node src/simulated_node.js --port 5001 --role B"
+    },
+    "keywords": [
+        "watcher",
+        "system-monitor",
+        "diagnostics"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "commander": "^11.1.0",
+        "express": "^4.18.2",
+        "nodemailer": "^6.9.7",
+        "uuid": "^9.0.1",
+        "yaml": "^2.3.4"
+    }
+}
